@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/singh-amit-45/sql-/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/singh-amit-45/leetcode-sql/tree/master/0177-nth-highest-salary) |
 | [0184-department-highest-salary](https://github.com/singh-amit-45/leetcode-sql/tree/master/0184-department-highest-salary) |
 | [0511-game-play-analysis-i](https://github.com/singh-amit-45/leetcode-sql/tree/master/0511-game-play-analysis-i) |
