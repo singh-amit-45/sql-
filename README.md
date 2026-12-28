@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0177-nth-highest-salary](https://github.com/singh-amit-45/leetcode-sql/tree/master/0177-nth-highest-salary) |
 | [0184-department-highest-salary](https://github.com/singh-amit-45/leetcode-sql/tree/master/0184-department-highest-salary) |
 | [0511-game-play-analysis-i](https://github.com/singh-amit-45/leetcode-sql/tree/master/0511-game-play-analysis-i) |
+| [0550-game-play-analysis-iv](https://github.com/singh-amit-45/sql-/tree/master/0550-game-play-analysis-iv) |
 | [0577-employee-bonus](https://github.com/singh-amit-45/leetcode-sql/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/singh-amit-45/leetcode-sql/tree/master/0584-find-customer-referee) |
 | [0585-investments-in-2016](https://github.com/singh-amit-45/leetcode-sql/tree/master/0585-investments-in-2016) |
